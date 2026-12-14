@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary">#38BDF8</color>
+    <color name="primary_dark">#0284C7</color>
+    <color name="accent">#00E676</color>
+
+    <!-- Dark Mode Color Palette -->
+    <color name="bg_app">#0B0F19</color>
+    <color name="card_bg">#151D2A</color>
+    <color name="card_stroke">#26334D</color>
+
+    <color name="header_gradient_start">#0F172A</color>
+    <color name="header_gradient_end">#1E293B</color>
+
+    <color name="search_bg">#1E293B</color>
+    <color name="dialog_bg">#151D2A</color>
+
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_header_primary">#F8FAFC</color>
+    <color name="text_header_secondary">#94A3B8</color>
+
+    <color name="icon_active">#38BDF8</color>
+
+    <color name="color_allowed">#4CAF50</color>
+    <color name="color_allowed_light">#1B5E20</color>
+    <color name="color_blocked">#EF5350</color>
+    <color name="color_blocked_light">#B71C1C</color>
+    <color name="color_system_app">#FF9800</color>
+    <color name="color_system_app_light">#E65100</color>
+</resources>
